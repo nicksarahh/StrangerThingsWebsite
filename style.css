@@ -1,3 +1,4 @@
+@charset "UTF-8";
 * {
   margin: 0;
   padding: 0;
@@ -6,10 +7,9 @@
 
 @font-face {
   font-family: "Benguiat";
-  src: url(fontes/Benguiat\ Bold.ttf);
+  src: url(fontes/Benguiat-Bold.ttf);
 }
-
-html, body{
+html, body {
   overflow-x: hidden;
   max-width: 100%;
 }
@@ -34,11 +34,9 @@ header {
   z-index: 9;
   font-weight: 700;
   font-size: 1vw;
-
-  img{
-    width: 7%;
-  }
-
+}
+header img {
+  width: 7%;
 }
 
 section {
@@ -52,92 +50,82 @@ ul {
 }
 
 .hero {
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  min-height: 100dvh;
   display: flex;
   align-items: start;
   justify-content: space-between;
   padding: 11.4vw 6.6vw 6.6vw 6.6vw;
   position: relative;
-
-  picture{
-    position: absolute;
-    z-index: 1;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-
-    img{
-      position: absolute;
-      z-index: 1;
-      left: 0;
-      top: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-  }
-
-  .esquerda,
-  .direita {
-    width: 23vw;
-    z-index: 3;
-  }
-
-  .esquerda {
-    text-transform: uppercase;
-
-    h3 {
-      font-size: 1.6vw;
-      font-weight: 300;
-      letter-spacing: 42%;
-      padding-bottom: 1vw;
-    }
-
-    h1 {
-      font-size: 3.1vw;
-      line-height: 108%;
-      font-family: "Benguiat";
-    }
-  }
-
-  .direita {
-    display: flex;
-    flex-direction: column;
-    align-items: end;
-
-    p {
-      text-align: end;
-      font-size: 1.8vw;
-      margin-bottom: 1vw;
-    }
-
-    button {
-      background-color: transparent;
-      color: white;
-      font-size: 1vw;
-      text-transform: uppercase;
-      display: flex;
-      align-items: center;
-      justify-content: right;
-      gap: 0.9vw;
-      border: none;
-      outline: none;
-      border-bottom: 0.06vw solid white;
-      padding: 0.6vw 0;
-
-      img {
-        width: 1vw;
-        height: auto;
-        min-width: 14px;
-      }
-    }
-  }
+  overflow: hidden;
+}
+.hero picture {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+.hero picture img {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero .esquerda,
+.hero .direita {
+  width: 23vw;
+  z-index: 3;
+}
+.hero .esquerda {
+  text-transform: uppercase;
+}
+.hero .esquerda h3 {
+  font-size: 1.6vw;
+  font-weight: 300;
+  letter-spacing: 42%;
+  padding-bottom: 1vw;
+}
+.hero .esquerda h1 {
+  font-size: 3.1vw;
+  line-height: 108%;
+  font-family: "Benguiat";
+}
+.hero .direita {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+.hero .direita p {
+  text-align: end;
+  font-size: 1.8vw;
+  margin-bottom: 1vw;
+}
+.hero .direita button {
+  background-color: transparent;
+  color: white;
+  font-size: 1vw;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  gap: 0.9vw;
+  border: none;
+  outline: none;
+  border-bottom: 0.06vw solid white;
+  padding: 0.6vw 0;
+}
+.hero .direita button img {
+  width: 1vw;
+  height: auto;
+  min-width: 14px;
 }
 
-.hero:before{
+.hero:before {
   content: "";
   width: 100%;
   height: 100%;
@@ -154,113 +142,99 @@ ul {
   background-size: cover;
   position: relative;
   z-index: 2;
-  background-color: #0c0102; 
+  background-color: #0c0102;
 }
 
 .secaoCidade {
   flex-direction: column;
   padding: 6.6vw 6.6vw 0 6.6vw;
-
-  .titulo {
-    width: 100%;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-
-    h2,
-    button {
-      text-transform: uppercase;
-    }
-
-    h2 {
-      font-size: 2.1vw;
-      font-weight: 400;
-    }
-
-    button {
-      background-color: transparent;
-      color: white;
-      font-size: 1vw;
-      display: flex;
-      align-items: center;
-      justify-content: right;
-      gap: 14px;
-      border: none;
-      outline: none;
-      border-bottom: 1px solid white;
-      padding: 0.6vw 0;
-    }
-  }
-
-  .cards {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    margin-top: 4vw;
-
-    .card {
-      background-image: url("imagens/card1.webp");
-      width: 31.2%;
-      aspect-ratio: 16/9;
-      background-repeat: no-repeat;
-      background-size: cover;
-      background-position: center;
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      padding: 0 1.1vw 1.1vw 1.1vw;
-
-      h3,
-      p {
-        font-weight: 400;
-        text-transform: capitalize;
-        font-size: 1.5vw;
-      }
-
-      p {
-        text-transform: uppercase;
-        font-size: 1vw;
-      }
-    }
-
-    .card:nth-child(2) {
-      background-image: url("imagens/card2.webp");
-    }
-
-    .card:nth-child(3) {
-      background-image: url("imagens/card3.webp");
-    }
-  }
+}
+.secaoCidade .titulo {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.secaoCidade .titulo h2,
+.secaoCidade .titulo button {
+  text-transform: uppercase;
+}
+.secaoCidade .titulo h2 {
+  font-size: 2.1vw;
+  font-weight: 400;
+}
+.secaoCidade .titulo button {
+  background-color: transparent;
+  color: white;
+  font-size: 1vw;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  gap: 14px;
+  border: none;
+  outline: none;
+  border-bottom: 1px solid white;
+  padding: 0.6vw 0;
+}
+.secaoCidade .cards {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4vw;
+}
+.secaoCidade .cards .card {
+  background-image: url("imagens/card1.webp");
+  width: 31.2%;
+  aspect-ratio: 16/9;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  padding: 0 1.1vw 1.1vw 1.1vw;
+}
+.secaoCidade .cards .card h3,
+.secaoCidade .cards .card p {
+  font-weight: 400;
+  text-transform: capitalize;
+  font-size: 1.5vw;
+}
+.secaoCidade .cards .card p {
+  text-transform: uppercase;
+  font-size: 1vw;
+}
+.secaoCidade .cards .card:nth-child(2) {
+  background-image: url("imagens/card2.webp");
+}
+.secaoCidade .cards .card:nth-child(3) {
+  background-image: url("imagens/card3.webp");
 }
 
 .secaoDepoimentos {
   display: flex;
   flex-direction: column;
   padding: 9.2vw 6.6vw 9.2vw 6.6vw;
-
-  .logotipos {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-    padding-bottom: 5.3vw;
-  }
-
-  .depoimentos {
-    display: flex;
-    justify-content: space-between;
-
-    .depoimento {
-      width: 23%;
-      font-size: 1vw;
-      font-weight: 400;
-
-      img {
-        padding-bottom: 1.9vw;
-      }
-    }
-  }
+}
+.secaoDepoimentos .logotipos {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding-bottom: 5.3vw;
+}
+.secaoDepoimentos .depoimentos {
+  display: flex;
+  justify-content: space-between;
+}
+.secaoDepoimentos .depoimentos .depoimento {
+  width: 23%;
+  font-size: 1vw;
+  font-weight: 400;
+}
+.secaoDepoimentos .depoimentos .depoimento img {
+  padding-bottom: 1.9vw;
 }
 
 .secaoAgradecimentos {
@@ -270,23 +244,20 @@ ul {
   position: relative;
   z-index: 2;
   background-color: #0C0102;
-
-  h2 {
-    font-weight: 400;
-    text-align: center;
-    font-size: 2.1vw;
-  }
-
-  ul {
-    display: flex;
-    justify-content: space-between;
-    padding-top: 2.6vw;
-    font-size: 1.1vw;
-  }
-
-  .agradecimentosParte2{
-    display: none ;
-  }
+}
+.secaoAgradecimentos h2 {
+  font-weight: 400;
+  text-align: center;
+  font-size: 2.1vw;
+}
+.secaoAgradecimentos ul {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 2.6vw;
+  font-size: 1.1vw;
+}
+.secaoAgradecimentos .agradecimentosParte2 {
+  display: none;
 }
 
 footer {
@@ -299,121 +270,101 @@ footer {
   display: flex;
   flex-direction: column;
   padding-bottom: 2.75vw;
-
-  .conteudoFooter {
-    display: flex;
-    width: 100%;
-    padding: 11.2vw 5.9vw 0 5.9vw;
-    margin-bottom: 7.6vw;
-    justify-content: space-between;
-
-    .logoFooter {
-      width: 24.8%;
-
-      h3,
-      h2 {
-        text-transform: uppercase;
-      }
-
-      h3 {
-        font-size: 1.6vw;
-        font-weight: 300;
-        letter-spacing: 42%;
-        padding-bottom: 1vw;
-      }
-
-      h2 {
-        font-size: 3.1vw;
-        line-height: 108%;
-        font-family: "Benguiat";
-      }
-    }
-
-    .secoesFooter {
-      width: 45.9%;
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-
-      .social,
-      .parceiros,
-      .institucional {
-        h3 {
-          text-transform: uppercase;
-          font-weight: 400;
-          font-size: 1.3vw;
-          margin-bottom: 0.78vw;
-        }
-      }
-
-      .social {
-        ul {
-          display: flex;
-          justify-content: space-between;
-
-          li {
-            width: 21%;
-          }
-        }
-      }
-
-      .parceiros {
-        img {
-          width: 79%;
-        }
-      }
-    }
-  }
-
-  .logotiposFooter {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    padding: 0 3.7vw 0 3.7vw;
-    margin-bottom: 1.5vw;
-
-    img:nth-child(1) {
-      width: 7.6vw;
-    }
-
-    img:nth-child(2) {
-      width: 5.7vw;
-    }
-  }
-
-  .textoInfinito {
-    display: flex;
-    text-transform: uppercase;
-    font-family: "Benguiat";
-    white-space: nowrap;
-    font-size: 8.4vw;
-    color: #c8c5c5;
-    mix-blend-mode: color-dodge;
-    animation: textoInfinito 10s infinite linear;
-  }
+}
+footer .conteudoFooter {
+  display: flex;
+  width: 100%;
+  padding: 11.2vw 5.9vw 0 5.9vw;
+  margin-bottom: 7.6vw;
+  justify-content: space-between;
+}
+footer .conteudoFooter .logoFooter {
+  width: 24.8%;
+}
+footer .conteudoFooter .logoFooter h3,
+footer .conteudoFooter .logoFooter h2 {
+  text-transform: uppercase;
+}
+footer .conteudoFooter .logoFooter h3 {
+  font-size: 1.6vw;
+  font-weight: 300;
+  letter-spacing: 42%;
+  padding-bottom: 1vw;
+}
+footer .conteudoFooter .logoFooter h2 {
+  font-size: 3.1vw;
+  line-height: 108%;
+  font-family: "Benguiat";
+}
+footer .conteudoFooter .secoesFooter {
+  width: 45.9%;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+footer .conteudoFooter .secoesFooter .social h3,
+footer .conteudoFooter .secoesFooter .parceiros h3,
+footer .conteudoFooter .secoesFooter .institucional h3 {
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 1.3vw;
+  margin-bottom: 0.78vw;
+}
+footer .conteudoFooter .secoesFooter .social ul {
+  display: flex;
+  justify-content: space-between;
+}
+footer .conteudoFooter .secoesFooter .social ul li {
+  width: 21%;
+}
+footer .conteudoFooter .secoesFooter .parceiros img {
+  width: 79%;
+}
+footer .logotiposFooter {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 3.7vw 0 3.7vw;
+  margin-bottom: 1.5vw;
+}
+footer .logotiposFooter img:nth-child(1) {
+  width: 7.6vw;
+}
+footer .logotiposFooter img:nth-child(2) {
+  width: 5.7vw;
+}
+footer .textoInfinito {
+  display: flex;
+  text-transform: uppercase;
+  font-family: "Benguiat";
+  white-space: nowrap;
+  font-size: 8.4vw;
+  color: #c8c5c5;
+  mix-blend-mode: color-dodge;
+  animation: textoInfinito 10s infinite linear;
 }
 
 /* PRE-LOADER */
-#preLoader{
-  width: 100%;
-  height: 100vh;
+#preLoader {
   position: fixed;
+  inset: 0;
+  z-index: 999999;
+  width: 100%;
+  height: 100dvh;
   background-color: #0C0102;
   display: flex;
   justify-content: center;
   align-items: center;
-
-  svg{
-    width: 40vw;
-    height: auto;
-
-    path{
-      fill: rgba(132, 6, 6, 0.663);
-      stroke: rgb(171, 6, 6);
-      stroke-dasharray: 870;
-      stroke-dashoffset: 870;
-    }
-  }
+}
+#preLoader svg {
+  width: 40vw;
+  height: auto;
+}
+#preLoader svg path {
+  fill: rgba(132, 6, 6, 0.663);
+  stroke: rgb(171, 6, 6);
+  stroke-dasharray: 870;
+  stroke-dashoffset: 870;
 }
 
 @keyframes textoInfinito {
@@ -421,417 +372,325 @@ footer {
     transform: translateX(-100%);
   }
 }
-
 /* RESPONSIVIDADE */
-
 /* até width de 1400px responsivel, abaixo disso necessita de ajuste */
-
-@media (max-width:1400px) {
-  .hero .direita button{
+@media (max-width: 1400px) {
+  .hero .direita button {
     font-size: 14px;
   }
-
-  .secaoCidade .titulo button{
+  .secaoCidade .titulo button {
     font-size: 14px;
   }
-
-  .secaoCidade .cards .card p{
+  .secaoCidade .cards .card p {
     font-size: 14px;
   }
-
-  .secaoDepoimentos .depoimentos .depoimento p{
+  .secaoDepoimentos .depoimentos .depoimento p {
     font-size: 14px;
   }
 }
-
-@media (max-width: 1280px){
-  .secaoAgradecimentos ul{
+@media (max-width: 1280px) {
+  .secaoAgradecimentos ul {
     font-size: 16px;
   }
 }
-
-@media (max-width: 1195px){
-  footer .conteudoFooter .secoesFooter{
+@media (max-width: 1195px) {
+  footer .conteudoFooter .secoesFooter {
     flex: 1;
     padding-left: 20%;
-
-    .social, .parceiros, .institucional{
-      h3{
-        font-size: 20px;
-      }
-    }
+  }
+  footer .conteudoFooter .secoesFooter .social h3, footer .conteudoFooter .secoesFooter .parceiros h3, footer .conteudoFooter .secoesFooter .institucional h3 {
+    font-size: 20px;
   }
 }
-
-@media (max-width: 1100px){
-  .secaoCidade .cards .card{
+@media (max-width: 1100px) {
+  .secaoCidade .cards .card {
     flex-direction: column;
     justify-content: end;
     align-items: start;
   }
 }
-
-@media (max-width: 1024px){
-  header{
-    img{
-      width: 9.7vw;
-    }
-
-    h2{
-      font-size: 2.44vw;
-    }
+@media (max-width: 1024px) {
+  header img {
+    width: 9.7vw;
   }
-
-  main{
+  header h2 {
+    font-size: 2.44vw;
+  }
+  main {
     display: flow-root;
-    .hero {
-      margin-top: 9.9vh;
-      padding-top: 5.22vh;
-      .direita {
-        width: 33vw;
-
-          p {
-              font-size: 2.6vw;
-          }
-      }
-
-      .esquerda{
-        width: 33vw;
-
-        h3{
-          font-size: 2.1vw;
-        }
-        h1{
-          font-size: 4vw;
-        }
-      }
-    }
-
-    .hero:before{
-      content: "";
-      width: 100%;
-      height: 100%;
-      left: 0;
-      top: 0;
-      position: absolute;
-      z-index: 2;
-      background: linear-gradient(180deg, #0C0102 0%, rgba(0, 0, 0, 0) 9.76%), linear-gradient(179.89deg, rgba(0, 0, 0, 0) 66.85%, #0C0102 99.9%), radial-gradient(50% 50% at 50% 50%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.6) 100%);
-
-    }
   }
-
-  .secaoCidade{
-    .titulo{
-      h2{
-        font-size: 3.1vw;
-      }
-    }
-
-    .cards{
-      gap: 3.13vw;
-      .card{
-        min-width: 0;
-        height: 231px;
-
-        h3{
-          font-size: clamp(14px, 5vw, 20px);
-        }
-      }
-    }
+  main .hero {
+    margin-top: 9.9vh;
+    padding-top: 5.22vh;
   }
-
-  .secaoDepoimentos{
-    .depoimentos{
-      display: flex;
-      gap: 5vw;
-
-      .depoimento{
-        width: auto;
-      }
-    }
+  main .hero .direita {
+    width: 33vw;
   }
-
-  .secaoAgradecimentos{
+  main .hero .direita p {
+    font-size: 2.6vw;
+  }
+  main .hero .esquerda {
+    width: 33vw;
+  }
+  main .hero .esquerda h3 {
+    font-size: 2.1vw;
+  }
+  main .hero .esquerda h1 {
+    font-size: 4vw;
+  }
+  main .hero:before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    position: absolute;
+    z-index: 2;
+    background: linear-gradient(180deg, #0C0102 0%, rgba(0, 0, 0, 0) 9.76%), linear-gradient(179.89deg, rgba(0, 0, 0, 0) 66.85%, #0C0102 99.9%), radial-gradient(50% 50% at 50% 50%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.6) 100%);
+  }
+  .secaoCidade .titulo h2 {
+    font-size: 3.1vw;
+  }
+  .secaoCidade .cards {
+    gap: 3.13vw;
+  }
+  .secaoCidade .cards .card {
+    min-width: 0;
+    height: 231px;
+  }
+  .secaoCidade .cards .card h3 {
+    font-size: clamp(14px, 5vw, 20px);
+  }
+  .secaoDepoimentos .depoimentos {
     display: flex;
-    h2{
-      font-size: 3vw;
-    }
-
-    .agradecimentos{
-      display: flex;
-      flex-direction: row;
-      width: max-content;
-      gap: 5vw;
-    }
-
-    ul{
-      animation: textoInfinito 20s infinite linear;
-      width: max-content;
-      display: flex;
-      justify-content: center;
-      gap: 5vw;
-    }
-
-    .agradecimentosParte2{
-      display: flex;
-    }
+    gap: 5vw;
   }
-
-  footer{
-    .conteudoFooter{
-      .secoesFooter{
-        margin-left: 12vw;
-        padding-left: 0;
-        .social, .institucional, .parceiros{
-          h3{
-            font-size: 16px;
-          }
-        }
-
-        .social{
-          ul{
-            li{
-              img{
-                width: 2.4vw;
-                height: auto;
-              }
-            }
-          }
-        }
-      }
-
-      .logoFooter{
-        h3{
-          width: 32.7vw;
-          font-size: 1.9vw;
-        }
-
-        h2{
-          font-size: 3.9vw;
-        }
-      }
-    }
-    .logotiposFooter{
-      img:nth-child(1){
-        width: 11.3vw;
-      }
-
-      img:nth-child(2){
-        width: 8.5vw;
-      }
-    }
+  .secaoDepoimentos .depoimentos .depoimento {
+    width: auto;
+  }
+  .secaoAgradecimentos {
+    display: flex;
+  }
+  .secaoAgradecimentos h2 {
+    font-size: 3vw;
+  }
+  .secaoAgradecimentos .agradecimentos {
+    display: flex;
+    flex-direction: row;
+    width: max-content;
+    gap: 5vw;
+  }
+  .secaoAgradecimentos ul {
+    animation: textoInfinito 20s infinite linear;
+    width: max-content;
+    display: flex;
+    justify-content: center;
+    gap: 5vw;
+  }
+  .secaoAgradecimentos .agradecimentosParte2 {
+    display: flex;
+  }
+  footer .conteudoFooter .secoesFooter {
+    margin-left: 12vw;
+    padding-left: 0;
+  }
+  footer .conteudoFooter .secoesFooter .social h3, footer .conteudoFooter .secoesFooter .institucional h3, footer .conteudoFooter .secoesFooter .parceiros h3 {
+    font-size: 16px;
+  }
+  footer .conteudoFooter .secoesFooter .social ul li img {
+    width: 2.4vw;
+    height: auto;
+  }
+  footer .conteudoFooter .logoFooter h3 {
+    width: 32.7vw;
+    font-size: 1.9vw;
+  }
+  footer .conteudoFooter .logoFooter h2 {
+    font-size: 3.9vw;
+  }
+  footer .logotiposFooter img:nth-child(1) {
+    width: 11.3vw;
+  }
+  footer .logotiposFooter img:nth-child(2) {
+    width: 8.5vw;
+  }
+  #preLoader svg {
+    width: 80vw;
+  }
+  #preLoader svg path {
+    stroke-width: 0.2vw;
   }
 }
-
-@media (max-width: 767px){
-  header{
-    img{
-      width: 24vw;
-    }
-
-    h2{
-      font-size: clamp(14px, 6vw, 25px);
-     
-    }
+@media (max-width: 767px) {
+  header img {
+    width: 24vw;
   }
-  main{
-      .hero{
-        margin-top: 0;
-        flex-direction: column;
-        align-items: center;
-        padding-top: 11vh;
-
-        .direita{
-          display: flex;
-          flex-direction: column;
-          align-items: start;
-          flex-wrap: wrap;
-          width: 100%;
-          p{
-            font-size: clamp(14px, 7vw, 27px);
-            text-align: left;
-          }
-
-          button{
-            font-size: 14px;
-          }
-        }
-
-        .esquerda{
-          text-align: center;
-          width: 100vw;
-
-          h3{
-            font-size: clamp(14px, 5vw, 25px);
-          }
-
-          h1{
-            font-size: clamp(14px, 9vw, 48px);
-          }
-        }
-      }
-
-      .hero::before{
-        content: "";
-        width: 100%;
-        height: 100%;
-        left: 0;
-        top: 0;
-        position: absolute;
-        z-index: 2;
-        background: linear-gradient(180.05deg, #0C0102 0.05%, rgba(0, 0, 0, 0) 20.29%), linear-gradient(179.91deg, rgba(0, 0, 0, 0) 77.18%, rgba(12, 1, 2, 0.97) 99.92%), radial-gradient(88.5% 50% at 50% 50%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.236428) 39.4%, rgba(0, 0, 0, 0.6) 100%);
-      }
-
-      .secaoCidade{
-        .titulo{
-          h2{
-            font-size: clamp(14px, 6vw, 32px);
-          }
-
-          button{
-            display: none;
-          }
-        }
-
-        .cards{
-          flex-direction: column;
-          width: 100%;
-          gap: 5vh;
-
-          .card{
-            width: 100%;
-          }
-        }
-      }
-
-      .secaoDepoimentos{
-        margin: 15vw auto;
-        .logotipos{
-          img:nth-child(1), img:nth-child(3){
-            width: 19vw;
-            height: auto;
-          }
-
-          img:nth-child(2){
-            width: 38vw;
-            height: auto;
-          }
-
-        }
-        .depoimentos{
-          flex-direction: column;
-          width: 100%;
-          gap: 8vh;
-
-          .depoimento{
-            width: 100%;
-            
-            img{
-              margin-bottom: 3vh;
-            }
-          }
-        }
-      }
-
-      .secaoAgradecimentos{
-        margin-bottom: 15vw;
-        gap: 1vh;
-        h2{
-          font-size: clamp(14px, 6vw, 32px);
-        }
-      
-      }
+  header h2 {
+    font-size: clamp(14px, 6vw, 25px);
   }
-
-  footer{
-    height: 100vh;
+  main .hero {
+    margin-top: 0;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 11vh;
+  }
+  main .hero .direita {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  main .hero .direita p {
+    font-size: clamp(14px, 7vw, 27px);
+    text-align: left;
+  }
+  main .hero .direita button {
+    font-size: 14px;
+  }
+  main .hero .esquerda {
+    text-align: center;
+    width: 100%;
+  }
+  main .hero .esquerda h3 {
+    font-size: clamp(14px, 5vw, 25px);
+  }
+  main .hero .esquerda h1 {
+    font-size: clamp(14px, 9vw, 48px);
+  }
+  main .hero::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    position: absolute;
+    z-index: 2;
+    background: linear-gradient(180.05deg, #0C0102 0.05%, rgba(0, 0, 0, 0) 20.29%), linear-gradient(179.91deg, rgba(0, 0, 0, 0) 77.18%, rgba(12, 1, 2, 0.97) 99.92%), radial-gradient(88.5% 50% at 50% 50%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.236428) 39.4%, rgba(0, 0, 0, 0.6) 100%);
+  }
+  main .secaoCidade .titulo h2 {
+    font-size: clamp(14px, 6vw, 32px);
+  }
+  main .secaoCidade .titulo button {
+    display: none;
+  }
+  main .secaoCidade .cards {
+    flex-direction: column;
+    width: 100%;
+    gap: 5vh;
+  }
+  main .secaoCidade .cards .card {
+    width: 100%;
+  }
+  main .secaoDepoimentos {
+    margin: 15vw auto;
+  }
+  main .secaoDepoimentos .logotipos img:nth-child(1), main .secaoDepoimentos .logotipos img:nth-child(3) {
+    width: 19vw;
+    height: auto;
+  }
+  main .secaoDepoimentos .logotipos img:nth-child(2) {
+    width: 38vw;
+    height: auto;
+  }
+  main .secaoDepoimentos .depoimentos {
+    flex-direction: column;
+    width: 100%;
+    gap: 8vh;
+  }
+  main .secaoDepoimentos .depoimentos .depoimento {
+    width: 100%;
+  }
+  main .secaoDepoimentos .depoimentos .depoimento img {
+    margin-bottom: 3vh;
+  }
+  main .secaoAgradecimentos {
+    margin-bottom: 15vw;
+    gap: 1vh;
+  }
+  main .secaoAgradecimentos h2 {
+    font-size: clamp(14px, 6vw, 32px);
+  }
+  footer {
+    height: 100dvh;
     background-position: 70%;
-    .conteudoFooter{
-      display: flex;
-      flex-direction: column;
-      width: 100%;
-      align-items: center;
-      
-
-      .logoFooter{
-        display: flex;
-        width: 100%;
-        flex-direction: column;
-        align-items: center;
-        margin-top: 5vh;
-
-        h2{
-          text-align: center;
-          width: 100%;
-          font-size: clamp(14px, 10vw, 40px);
-        }
-        h3{
-          text-align: center;
-          width: 100%;
-          font-size: clamp(14px, 5vw, 20px);
-        }
-      }
-      .secoesFooter{
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        width: 100%;
-        margin: 0;
-
-        .social{
-          width: 100%;
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          margin-top: 4vh;
-          margin-bottom: 4vh;
-          ul{
-            display: flex;
-            width: 50%;
-            justify-content: center;
-
-            li{
-              display: flex;
-              justify-content: center;
-
-              img{
-                width: 6vw;
-              }
-            }
-          }
-
-          h3{
-            width: 50%;
-            text-align: center;
-          }
-        }
-
-        .parceiros, .institucional{
-          width: fit-content;
-          align-self: flex-start;
-          font-size: clamp(14px, 3vw, 16px);
-
-          img{
-            width: 25vw;
-          }
-        }
-      }
-    }
-
-    .logotiposFooter{
-      margin-top: auto;
-
-      img:nth-child(1){
-        width: 20vw;
-      }
-
-      img:nth-child(2){
-        width: 19vw;
-      }
-    }
-
   }
-
+  footer .conteudoFooter {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+  footer .conteudoFooter .logoFooter {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5vh;
+  }
+  footer .conteudoFooter .logoFooter h2 {
+    text-align: center;
+    width: 100%;
+    font-size: clamp(14px, 10vw, 40px);
+  }
+  footer .conteudoFooter .logoFooter h3 {
+    text-align: center;
+    width: 100%;
+    font-size: clamp(14px, 5vw, 20px);
+  }
+  footer .conteudoFooter .secoesFooter {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0;
+  }
+  footer .conteudoFooter .secoesFooter .social {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4vh;
+    margin-bottom: 4vh;
+  }
+  footer .conteudoFooter .secoesFooter .social ul {
+    display: flex;
+    width: 50%;
+    justify-content: center;
+  }
+  footer .conteudoFooter .secoesFooter .social ul li {
+    display: flex;
+    justify-content: center;
+  }
+  footer .conteudoFooter .secoesFooter .social ul li img {
+    width: 6vw;
+  }
+  footer .conteudoFooter .secoesFooter .social h3 {
+    width: 50%;
+    text-align: center;
+  }
+  footer .conteudoFooter .secoesFooter .parceiros, footer .conteudoFooter .secoesFooter .institucional {
+    width: fit-content;
+    align-self: flex-start;
+    font-size: clamp(14px, 3vw, 16px);
+  }
+  footer .conteudoFooter .secoesFooter .parceiros img, footer .conteudoFooter .secoesFooter .institucional img {
+    width: 25vw;
+  }
+  footer .logotiposFooter {
+    margin-top: auto;
+  }
+  footer .logotiposFooter img:nth-child(1) {
+    width: 20vw;
+  }
+  footer .logotiposFooter img:nth-child(2) {
+    width: 19vw;
+  }
+  #preLoader svg path {
+    stroke-width: 0.55vw;
+  }
 }
+
+/*# sourceMappingURL=style.css.map */
